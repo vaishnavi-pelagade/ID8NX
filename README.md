@@ -2,7 +2,7 @@
 
 A Flutter app for field agents who visit shops all day and log each visit, often with no signal. Every visit is saved on the phone first and uploaded later. If the network drops, the visit stays queued and is retried until it syncs.
 
-**Screen recording:** _[add link here](#)_
+**Screen recording:** [Watch the demo (docs/demo.mp4)](docs/demo.mp4)
 
 ## What it does
 
